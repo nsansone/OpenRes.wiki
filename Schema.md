@@ -1,4 +1,4 @@
-##Users
+## Users
 
 | col             | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-##Restaurants
+## Restaurants
 
 | col          | data type | details               |
 |--------------|-----------|-----------------------|
@@ -32,7 +32,7 @@
 * index on name
 * index on tag
 
-##Reviews
+## Reviews
 
 | col           | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -48,7 +48,7 @@
 * index on user_id, unique: true
 * index on restaurant_id, unique: true
 
-##Favorites
+## Favorites
 
 | col           | data type | details                        |
 |---------------|-----------|--------------------------------|
