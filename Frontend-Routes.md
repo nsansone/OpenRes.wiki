@@ -12,16 +12,16 @@
   * NewUserForm 
 * /search
   * SearchForm/bar
-*/frontpage
+* /frontpage
   * FeaturedRestaurantIndex
   * FeaturedAreaIndex
   * FeaturedInternationalAreaIndex
-*/users/:userId
+* /users/:userId
   * RecommendedForYou
   * MyProfile
   * MyDiningHistory
   * MySavedRestaurants
-*/restaurants
+* /restaurants
   * RestaurantIndex
   * RestaurantShow
     * ReviewsIndex
